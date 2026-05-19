@@ -1,0 +1,6 @@
+@ReviewDemoApi_HostAddress = http://localhost:5108
+
+GET {{ReviewDemoApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
