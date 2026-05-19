@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "0UeHizFNNwIg7axGkFWPzllKhOGFqN4AaRdJicEupb6sCZ0F4SOJq7admRlUKg0y0f9xtxqzrRax4b0NnJ/msg==",
+  "dgSpecHash": "zgTVbmgOnqnBuNm9kM1bxhYass1+R0IMkExhRu8xZY5cgyk624khclhFdf+EDhThglzZDf+rWt/JmZ5QLw5BlA==",
   "success": true,
-  "projectFilePath": "/Users/kast/Desktop/lunchAndLearn/code-review-demo/ReviewDemoApi/ReviewDemoApi.csproj",
+  "projectFilePath": "/Users/kast/Desktop/lunchAndLearn/code-review-demo/ReviewDemoApi.csproj",
   "expectedPackageFiles": [
     "/Users/kast/.nuget/packages/microsoft.aspnetcore.openapi/8.0.25/microsoft.aspnetcore.openapi.8.0.25.nupkg.sha512",
     "/Users/kast/.nuget/packages/microsoft.extensions.apidescription.server/6.0.5/microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
