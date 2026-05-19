@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/kast/Desktop/lunchAndLearn/code-review-demo/ReviewDemoApi/ReviewDemoApi.csproj": {}
+    "/Users/kast/Desktop/lunchAndLearn/code-review-demo/ReviewDemoApi.csproj": {}
   },
   "projects": {
-    "/Users/kast/Desktop/lunchAndLearn/code-review-demo/ReviewDemoApi/ReviewDemoApi.csproj": {
+    "/Users/kast/Desktop/lunchAndLearn/code-review-demo/ReviewDemoApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/kast/Desktop/lunchAndLearn/code-review-demo/ReviewDemoApi/ReviewDemoApi.csproj",
+        "projectUniqueName": "/Users/kast/Desktop/lunchAndLearn/code-review-demo/ReviewDemoApi.csproj",
         "projectName": "ReviewDemoApi",
-        "projectPath": "/Users/kast/Desktop/lunchAndLearn/code-review-demo/ReviewDemoApi/ReviewDemoApi.csproj",
+        "projectPath": "/Users/kast/Desktop/lunchAndLearn/code-review-demo/ReviewDemoApi.csproj",
         "packagesPath": "/Users/kast/.nuget/packages/",
-        "outputPath": "/Users/kast/Desktop/lunchAndLearn/code-review-demo/ReviewDemoApi/obj/",
+        "outputPath": "/Users/kast/Desktop/lunchAndLearn/code-review-demo/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/kast/.nuget/NuGet/NuGet.Config"

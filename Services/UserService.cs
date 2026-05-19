@@ -19,7 +19,7 @@ public class UserService : IUserService
         return Task.FromResult(user == null ? null : MapToDto(user));
     }
 
-    public Task<UserDto> CreateUserAsync(string email, string name)
+    public Task<UserDto> CreateUserAsync(string email, string name, string? phone = null)
     {
         var user = new User
         {
@@ -31,6 +31,29 @@ public class UserService : IUserService
         };
 
         Users.Add(user);
+        return Task.FromResult(MapToDto(user));
+    }
+
+    public async Task<bool> DeleteUserAsync(int id)
+    {
+        var user = Users.FirstOrDefault(u => u.Id == id);
+        if (user == null)
+            return false;
+
+        Users.Remove(user);
+        await Task.Delay(100);
+        return true;
+    }
+
+    public Task<UserDto> UpdateUserAsync(int id, UpdateUserRequest request)
+    {
+        var user = Users.FirstOrDefault(u => u.Id == id);
+        if (user == null)
+            throw new InvalidOperationException("User not found");
+
+        user.Email = request.Email;
+        user.Name = request.Name;
+
         return Task.FromResult(MapToDto(user));
     }
 
